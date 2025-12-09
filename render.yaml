@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: kotak-trade-webhook
+    env: docker
+    plan: free
+    region: oregon
+    dockerfilePath: Dockerfile
+    envVars:
+      - key: ACCESS_TOKEN
+        from: env
+      - key: MOBILE
+        from: env
+      - key: UCC
+        from: env
+      - key: WEBHOOK_SECRET
+        from: env
